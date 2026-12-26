@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+          content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Permit - MTL</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="permit-card">
+
+    <header class="status valid">
+        <div class="status-icon">&#10003;</div>
+        <h2>Permit Válido</h2>
+        <p>Permit Válido e em vigor.</p>
+    </header>
+
+    <div class="permit-details">
+
+        <div class="detail-row">
+            <span>Código</span>
+            <strong>PER/MAP/2614/01M9T7030MQSAAYRY028BXYMXW</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Estado</span>
+            <strong>Aprovado</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Categoria</span>
+            <strong>Mercadoria</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Subcategoria</span>
+            <strong>Regular</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Período</span>
+            <strong>Trimestral</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Modalidade</span>
+            <strong>Emissão</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Matrícula</span>
+            <strong>AGC627MP</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Titular</span>
+            <strong>SUPER STEEL, LDA</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Província</span>
+            <strong>Maputo Província</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Emissão</span>
+            <strong>2027-01-02</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Validade</span>
+            <strong>2027-04-02</strong>
+        </div>
+
+        <div class="detail-row">
+            <span>Assinado por</span>
+            <strong>Alberto Jacob Matusse</strong>
+        </div>
+
+        <div class="countries">
+            <h4>PAÍSES ASSOCIADOS AO REGISTO</h4>
+
+            <span>África do Sul</span>
+            <span>Angola</span>
+            <span>Botsuana</span>
+            <span>Lesoto</span>
+            <span>Malawi</span>
+            <span>Maurícia</span>
+            <span>Namíbia</span>
+            <span>República Democrática do Congo</span>
+            <span>Suazilândia</span>
+            <span>Tanzânia</span>
+            <span>Zâmbia</span>
+            <span>Zimbabwe</span>
+        </div>
+
+    </div>
+
+    <footer>
+        Verificação oficial - Ministério dos Transportes e Logística
+         <span id="verificationDate"></span>
+    </footer>
+
+</div>
+<script>
+    const now = new Date();
+
+    const date = now.toLocaleDateString('pt-PT', {
+        timeZone: 'Africa/Maputo'
+    });
+
+    const time = now.toLocaleTimeString('pt-PT', {
+        timeZone: 'Africa/Maputo',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+    });
+
+    document.getElementById('verificationDate')
+        .textContent = date + ' ' + time;
+</script>
+</body>
+</html>
